@@ -20,6 +20,7 @@ This repository grew out of the original [*Awesome Machine Learning Interpretabi
   - [Community Frameworks and Guidance](#community-frameworks-and-guidance)
     - [Frameworks, Principles, and Organizational Risk Management](#frameworks-principles-and-organizational-risk-management)
     - [Impact Assessment, Auditing, and Assurance](#impact-assessment-auditing-and-assurance)
+      - [Published AI Audits and Evaluations](#published-ai-audits-and-evaluations)
     - [Data Governance, Documentation, and Transparency](#data-governance-documentation-and-transparency)
     - [Safety, Security, and Incident Response](#safety-security-and-incident-response)
     - [Sector-Specific Implementation Guidance](#sector-specific-implementation-guidance)
@@ -169,6 +170,26 @@ This section is for responsible ML guidance put forward by organizations or indi
 * [Unite.AI: How to perform an AI Audit in 2023](https://www.unite.ai/how-to-perform-an-ai-audit-in-2023/)
 * [When Not to Trust Your Explanations](https://docs.google.com/presentation/d/10a0PNKwoV3a1XChzvY-T1mWudtzUIZi3sCMzVwGSYfM/edit)
 * [Who Should Develop Which AI Evaluations?](https://oms-www.files.svdcdn.com/production/downloads/reports/Who%20should%20develop%20which%20AI%20evaluations.pdf?dm=1737016728)
+
+##### Published AI Audits and Evaluations
+
+Completed assessments of identifiable AI and algorithmic systems, including third-party audits, deployer-led evaluations, and regulator investigations.
+
+* [Bias Audit of Morgan Stanley’s Use of Eightfold Model for Scoring Applicants](https://www.morganstanley.com/content/dam/msdotcom/en/disclosures/Bias_Audit_of_Morgan_Stanleys_Use_of_Eightfold_Model_For_Scoring_Applicants.pdf) | BLDS, July 2026. Employer-commissioned audit of résumé screening using actual applicant records. Reports scoring ratios by demographic group and intersection.
+* [Report on the Apple Card Investigation](https://www.dfs.ny.gov/system/files/documents/2021/03/rpt_202103_apple_card_investigation.pdf) | New York State Department of Financial Services, March 2021. Regulatory investigation of Goldman Sachs’s underwriting decisions for nearly 400,000 Apple Card applicants. The department reported no evidence of fair-lending violations in the decisions it examined and documented changes to the appeals process.
+* [Meta VRS Compliance Metrics Verification Report](https://www.justice.gov/d9/2024-07/meta_vrs_compliance_metrics_verification_report_-_june_28_2024_0.pdf) | Guidehouse, June 2024. Third-party verification that Meta’s Variance Reduction System met the housing-ad delivery targets specified in its U.S. Department of Justice settlement for the period reviewed.
+* [Algorithmic Impact Assessment – Advanced Analytics Triage of Visitor Record Applications](https://open.canada.ca/data/dataset/01396e33-2c69-47e5-9381-32e717943b96) | Immigration, Refugees and Citizenship Canada. Completed impact assessment and executive summary of a peer review by Shared Services Canada.
+* [Universal Credit Advances Model – Fairness Assessment](https://www.gov.uk/government/publications/fairness-assessment-including-statistical-analysis-of-the-universal-credit-advances-machine-learning-model-1-april-2024-to-31-march-2025/universal-credit-advances-model-fairness-assessment) | UK Department for Work and Pensions, July 2025. The department compared model referrals with human review outcomes and announced retraining and further evaluation after identifying disparities related to age and nationality.
+* [The External Audit of the VioGén System](https://dev.eticasfoundation.org/gender/the-external-audit-of-the-viogen-system/) | Eticas Foundation, with the Ana Bella Foundation, 2022. External audit examining how Spanish police use algorithmic risk scores in gender-based violence cases. The researchers worked without access to the system’s source code.
+* [Facial Recognition Technology in Law Enforcement Equitability Study](https://science.police.uk/site/assets/files/3396/frt-equitability-study_mar2023.pdf) | National Physical Laboratory, 2023. Operational testing of facial recognition used by the Metropolitan Police and South Wales Police, including performance across demographic groups.
+* [Autopilot System Driver Controls – Investigation EA22002](https://static.nhtsa.gov/odi/inv/2022/INCLA-EA22002-14498.pdf) | U.S. National Highway Traffic Safety Administration, April 2024. Combines crash analysis, vehicle testing, and human-factors review. Documents Tesla’s recall and the opening of a separate inquiry into the remedy.
+* [External Validation of a Widely Implemented Proprietary Sepsis Prediction Model in Hospitalized Patients](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307) | Andrew Wong et al., *JAMA Internal Medicine*, 2021. Retrospective external validation found limited predictive performance and a substantial alert burden for the original Epic Sepsis Model in one hospital system.
+* [Multicenter Prospective Validation of an Updated Proprietary Sepsis Prediction Model](https://pubmed.ncbi.nlm.nih.gov/41758510/) | Andrew Wong et al., *JAMA Network Open*, 2026. Validation of the Epic Sepsis Model version 2 across four health systems found improved discrimination, with substantial variation across sites and a continued high alert burden.
+* [Ambient AI Scribes in Clinical Practice: A Randomized Trial](https://doi.org/10.1056/AIoa2501000) | UCLA Health, *NEJM AI*. Compared Microsoft DAX and Nabla with usual care. Nabla reduced documentation time relative to the control group. The corresponding DAX result did not reach statistical significance.
+* [Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification](https://proceedings.mlr.press/v81/buolamwini18a.html) | Joy Buolamwini and Timnit Gebru, 2018. External evaluation measured differences in classification accuracy across skin-tone and gender groups in three commercial systems.
+* [Actionable Auditing: Investigating the Impact of Publicly Naming Biased Performance Results of Commercial AI Products](https://doi.org/10.1145/3306618.3314244) | Inioluwa Deborah Raji and Joy Buolamwini, 2019. Follow-up to *Gender Shades* retesting products from IBM, Microsoft, and Megvii after disclosure and examining the companies’ responses.
+* [LawNet AI: AI-Powered Legal Search](https://file.go.gov.sg/sandbox-salxresaro.pdf) | Singapore Academy of Law and Resaro, Global AI Assurance Sandbox, 2026. Third-party evaluation of answer correctness, fidelity to retrieved materials, and whether citations supported the answers.
+* [Agents for Financial Accounting and Reporting](https://file.go.gov.sg/sandbox-earlybirdxknovel.pdf) | Earlybird and Knovel Engineering, Global AI Assurance Sandbox, 2026. Tested document extraction, classification, and reconciliation against human-verified records. Also examined how earlier transactions influenced later decisions.
 
 #### Data Governance, Documentation, and Transparency
 
