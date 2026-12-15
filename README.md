@@ -749,6 +749,7 @@ Resources for evaluating ML and generative AI systems, covering safety, fairness
 | [OSWorld](https://github.com/xlang-ai/OSWorld) | Benchmark and execution environment for evaluating multimodal agents on desktop tasks spanning applications and operating systems. |
 | [SWE-bench](https://www.swebench.com/) | Benchmark family for evaluating software agents on repository issue resolution, with Verified, multilingual, and multimodal variants. |
 | [tau-bench](https://github.com/sierra-research/tau2-bench) | Simulated customer-service tasks for evaluating agents' tool use, policy adherence, and interaction with users, with text and voice benchmark tracks. |
+| [Workgrade](https://workgrade.org/research/) | Tests whether AI systems select the right record, calculate the amount, and choose the next action on 15 simulated work orders when instructions change or records arrive in a different order. |
 
 #### Robustness, Tabular ML, and Efficiency
 
